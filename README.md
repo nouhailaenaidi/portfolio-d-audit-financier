@@ -22,3 +22,7 @@ Portfolio de travaux réalisés dans le cadre de simulations virtuelles Forage (
 - Les deux opérations concernées totalisent 23 000 USD ; ce montant n'est pas une perte ni une anomalie comptable quantifiée.
 
 Les documents sont des synthèses reformulées à partir des livrables et justificatifs de simulation. Les supports pédagogiques originaux, factures, captures du portail et corrigés de référence ne sont pas redistribués. Les données détaillées de la simulation KPMG n'ont pas été fournies : aucun résultat chiffré n'est inventé. Les dates P2P ont été rapprochées des justificatifs et du tableau de résultats de référence. La matrice est une reconstitution analytique, non un fichier original complété.
+
+## Classeur Excel téléchargeable
+
+[Analyse des tests d'audit P2P & OTC (.xlsx)](excel/Analyse_Tests_Audit_P2P_OTC.xlsx) — trois onglets : tests P2P avec formules et synthèse, matrice risques-contrôles reconstituée, et assertions avec exemples de procédures P2P/OTC. Les résultats KPMG détaillés n'étant pas fournis, les exemples OTC ne constituent pas des tests exécutés.
