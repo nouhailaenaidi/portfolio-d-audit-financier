@@ -1,0 +1,6 @@
+Echantillon;Fournisseur;Montant USD;Niveau demandeur;Approbation requise;Trace disponible;Approbateur habilite;Date demande;Date approbation;Date facture;Approbation prealable;Conclusion
+1;Betty's Diner;4000;Associate;Non;N/A;N/A;;;2024-07-29;N/A;Non applicable
+2;Worldwide Computers;10500;Manager;Oui;Oui;Non;2024-09-02;2024-09-04;2024-09-06;Oui;Exception: approbateur non habilite
+3;Top Talent Consultants;15000;Senior Manager;Oui;Oui;Oui;2024-12-15;2025-01-05;2025-01-10;Oui;Conforme aux attributs testes
+4;Software Solutions;20000;Director;Oui;Oui;Oui;2025-03-18;2025-03-21;2025-03-22;Oui;Conforme aux attributs testes
+5;Brownstone Restaurant;12500;Senior Associate;Oui;Oui;Oui;2024-11-17;2024-11-18;2024-11-10;Non;Exception: approbation tardive
